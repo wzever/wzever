@@ -5,7 +5,7 @@
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=wzever.wzever)
 ![GitHub followers](https://img.shields.io/github/followers/wzever?label=Follow&style=social)
 
-I'm **Wenzheng Pan** (潘文峥), currently a Master student with [Thinklab-SJTU](https://thinklab.sjtu.edu.cn), School of Computer Science, Shanghai Jiao Tong University. I obtained my B.E. in Computer Science and Technology from SJTU in 2024. My recent research interests include **AI for complex optimization, generative models, and evaluation, harness/workflow designing, and post-training of LLMs/agents on long-horizon operations research tasks. Visit [my homepage](https://wzever.github.io) for detailed information about me. Contacts welcomed if you have same interests or any questions!
+I'm **Wenzheng Pan** (潘文峥), currently a Master student with [Thinklab-SJTU](https://thinklab.sjtu.edu.cn), School of Computer Science, Shanghai Jiao Tong University. I obtained my B.E. in Computer Science and Technology from SJTU in 2024. My recent research interests include **AI for complex optimization, generative models, and evaluation, harness/workflow designing, and post-training (in the future) of LLMs/agents on long-horizon operations research tasks**. Visit [my homepage](https://wzever.github.io) for detailed information about me. Contacts welcomed if you have same interests or any questions!
 
 
 <!-- He has published papers on ICLR and ICML as the (co-)first author and served as a reviewer for corresponding conferences..
